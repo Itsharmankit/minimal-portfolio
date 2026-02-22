@@ -460,7 +460,9 @@ nav.nav-hidden {
     transition: color .3s, box-shadow .15s, transform .15s;
     border: 2px solid var(--black);
     padding: 4px 10px;
-    box-shadow: 3px 3px 0 0 var(--yellow)
+    box-shadow: 3px 3px 0 0 var(--yellow);
+    background: none;
+    cursor: pointer;
 }
 
 .nav-logo:hover {
@@ -500,7 +502,10 @@ nav.nav-hidden {
     border-radius: 9px;
     font-family: 'Space Mono', monospace;
     transition: background .3s, color .3s, transform .2s;
-    white-space: nowrap
+    white-space: nowrap;
+    background: none;
+    border: none;
+    cursor: pointer;
 }
 
 .nav-pill-link:hover {

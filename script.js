@@ -323,6 +323,23 @@ window.addEventListener('scroll', () => {
     }
 }, { passive: true });
 
+// Navigation button click handler - scroll to section without hash
+document.querySelectorAll('[data-section]').forEach(button => {
+    button.addEventListener('click', (e) => {
+        e.preventDefault();
+        const section = button.dataset.section;
+        const targetElement = document.getElementById(section);
+        
+        if (targetElement) {
+            // Use smooth scroll
+            targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else if (section === 'Home') {
+            // If Home button clicked, scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    });
+});
+
 /* ── LOADER + HERO ENTRANCE (Respects reduced motion) ── */
 const animDuration = prefersReducedMotion ? 0.2 : 0.7;
 const animStagger = prefersReducedMotion ? 0.02 : 0.12;
