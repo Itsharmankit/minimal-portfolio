@@ -234,7 +234,7 @@ portfolio/
 2. **Social Media URLs** (index.html)
    - GitHub: Currently points to `https://github.com/Itsharmankit`
    - Instagram: `https://www.instagram.com/itsharmankit/`
-   - LinkedIn: `https://www.linkedin.com/in/itshamankit/`
+   - LinkedIn: `https://www.linkedin.com/in/itsharmankit/`
    - Behance: `https://www.behance.net/itsharmankit`
 
 3. **Canonical URL** (index.html line ~11)
