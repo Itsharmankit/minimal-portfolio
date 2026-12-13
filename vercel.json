@@ -1,6 +1,5 @@
 {
   "buildCommand": "",
-  "public": true,
   "headers": [
     {
       "source": "/(.*)",
